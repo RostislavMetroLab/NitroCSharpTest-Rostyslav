@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "RectanglesIntersects": {
+      "commandName": "Project",
+      "commandLineArgs": "..\\..\\..\\test.json"
+    }
+  }
+}
